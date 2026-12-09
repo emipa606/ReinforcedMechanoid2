@@ -1,6 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: heavy charge lance -->
   <RM_Gun_ChargeLanceHeavy.label>heavy charge lance</RM_Gun_ChargeLanceHeavy.label>
   <!-- EN: A heavy, pulse-charged rail-assisted lance weapon used by mechanoids. It fires three high-velocity rounds in quick succession as a burst, charged with unstable energy as each shot leaves the acceleration rail. -->
@@ -11,5 +10,4 @@
   <RM_Gun_ChargeLanceHeavy.tools.rail.label>rail</RM_Gun_ChargeLanceHeavy.tools.rail.label>
   <!-- EN: heavy charge lance -->
   <RM_Gun_ChargeLanceHeavy.verbs.Verb_Shoot.label>heavy charge lance</RM_Gun_ChargeLanceHeavy.verbs.Verb_Shoot.label>
-  
 </LanguageData>

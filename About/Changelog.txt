@@ -1,5 +1,8 @@
 # Changelog for ReinforcedMechanoid2
 
+1.6.11 - Last update of the AssetBundle version of the mod
+
+
 1.6.10 - Fixed royalty patches, gestalt engine code cleanup
 
 
