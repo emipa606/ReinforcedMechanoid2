@@ -9,7 +9,7 @@ namespace ReinforcedMechanoids.Harmony;
 [HarmonyPatch(typeof(PawnTweener), nameof(PawnTweener.PreDrawPosCalculation))]
 public static class PawnTweener_PreDrawPosCalculation
 {
-    private static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
+    public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
     {
         var codes = instructions.ToList();
         var pawnField = AccessTools.Field(typeof(PawnTweener), "pawn");

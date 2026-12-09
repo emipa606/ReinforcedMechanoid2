@@ -6,9 +6,9 @@ using Verse.AI;
 namespace ReinforcedMechanoids.Harmony;
 
 [HarmonyPatch(typeof(Pawn_JobTracker), nameof(Pawn_JobTracker.StartJob))]
-public class Pawn_JobTracker_StartJob
+public static class Pawn_JobTracker_StartJob
 {
-    private static bool Prefix(Pawn ___pawn, Job newJob)
+    public static bool Prefix(Pawn ___pawn, Job newJob)
     {
         if (!JobGiver_AIFightEnemy_TryGiveJob.gotoCombatJobs.Contains(newJob))
         {

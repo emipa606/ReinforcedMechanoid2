@@ -7,15 +7,15 @@ namespace ReinforcedMechanoids;
 
 public class CompProperties_MachineChargingStation : CompProperties_PawnDependsOn
 {
-    public List<string> blackListTurretGuns = new();
+    public readonly List<string> blackListTurretGuns = new();
+    public readonly float hoursToRecharge = 24;
+    public readonly bool showSetArea = true;
+    public readonly int skillLevel = 5;
+    public readonly ThingDef spawnWithWeapon = null;
+    public readonly bool turret = false;
     public List<WorkGiverDef> disallowedWorkGivers;
     public bool draftable = false;
     public float extraChargingPower;
-    public float hoursToRecharge = 24;
-    public bool showSetArea = true;
-    public int skillLevel = 5;
-    public ThingDef spawnWithWeapon = null;
-    public bool turret = false;
 
     public CompProperties_MachineChargingStation()
     {

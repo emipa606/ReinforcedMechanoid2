@@ -6,8 +6,8 @@ namespace ReinforcedMechanoids;
 
 public class GameComponent_MechWeapons : GameComponent
 {
-    private List<Pawn> mechWeaponKeys = [];
     private Dictionary<Pawn, ThingDef> MechWeapons = new();
+    private List<Pawn> mechWeaponKeys = [];
     private List<ThingDef> mechWeaponsValues = [];
 
     public GameComponent_MechWeapons(Game game)

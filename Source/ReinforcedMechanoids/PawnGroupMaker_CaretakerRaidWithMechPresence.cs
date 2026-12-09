@@ -18,7 +18,7 @@ public class PawnGroupMaker_CaretakerRaidWithMechPresence : PawnGroupMaker
             return false;
         }
 
-        var num = (int)MechPresenceInfo.Invoke(null, null);
+        var num = (int)(MechPresenceInfo.Invoke(null, null) ?? 0);
         return num > minimumPresence && num < maximumPresence;
     }
 }

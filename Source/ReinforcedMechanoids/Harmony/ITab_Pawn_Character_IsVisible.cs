@@ -7,8 +7,6 @@ namespace ReinforcedMechanoids.Harmony;
 [HarmonyPatch(typeof(ITab_Pawn_Character), nameof(ITab_Pawn_Character.IsVisible), MethodType.Getter)]
 public static class ITab_Pawn_Character_IsVisible
 {
-    public delegate Pawn PawnToShowInfoAbout(ITab_Pawn_Character __instance);
-
     private static readonly PawnToShowInfoAbout pawnToShowInfoAbout = AccessTools.MethodDelegate<PawnToShowInfoAbout>
         (AccessTools.Method(typeof(ITab_Pawn_Character), "get_PawnToShowInfoAbout"));
 
@@ -20,4 +18,6 @@ public static class ITab_Pawn_Character_IsVisible
             __result = false;
         }
     }
+
+    private delegate Pawn PawnToShowInfoAbout(ITab_Pawn_Character __instance);
 }

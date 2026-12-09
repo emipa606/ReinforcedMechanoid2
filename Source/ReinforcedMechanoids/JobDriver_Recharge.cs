@@ -12,21 +12,13 @@ public class JobDriver_Recharge : JobDriver
     private static readonly FleckDef MoteRecharge = DefDatabase<FleckDef>.GetNamed("VFE_Mechanoids_Mote_Recharge");
     private static readonly FleckDef MoteRepair = DefDatabase<FleckDef>.GetNamed("VFE_Mechanoids_Mote_Repair");
 
-    private CompPowerTrader compPowerTrader;
-
-    private CompMachineChargingStation myBuildingCompMachineChargingStation;
-
-    private CompPowerTrader myBuildingCompPowerTrader;
-
-    private Need_Power pawnNeed_Power;
-
     private CompPowerTrader BedCompPowerTrader
     {
         get
         {
-            compPowerTrader ??= job.GetTarget(TargetIndex.A).Thing.TryGetComp<CompPowerTrader>();
+            field ??= job.GetTarget(TargetIndex.A).Thing.TryGetComp<CompPowerTrader>();
 
-            return compPowerTrader;
+            return field;
         }
     }
 
@@ -34,9 +26,9 @@ public class JobDriver_Recharge : JobDriver
     {
         get
         {
-            pawnNeed_Power ??= pawn.needs.TryGetNeed<Need_Power>();
+            field ??= pawn.needs.TryGetNeed<Need_Power>();
 
-            return pawnNeed_Power;
+            return field;
         }
     }
 
@@ -44,10 +36,10 @@ public class JobDriver_Recharge : JobDriver
     {
         get
         {
-            myBuildingCompPowerTrader ??=
+            field ??=
                 CompMachine.cachedMachinesPawns[pawn].myBuilding.TryGetComp<CompPowerTrader>();
 
-            return myBuildingCompPowerTrader;
+            return field;
         }
     }
 
@@ -55,10 +47,10 @@ public class JobDriver_Recharge : JobDriver
     {
         get
         {
-            myBuildingCompMachineChargingStation ??= CompMachine.cachedMachinesPawns[pawn].myBuilding
+            field ??= CompMachine.cachedMachinesPawns[pawn].myBuilding
                 .TryGetComp<CompMachineChargingStation>();
 
-            return myBuildingCompMachineChargingStation;
+            return field;
         }
     }
 

@@ -8,7 +8,7 @@ public static class DamageWorker_AddInjury_GetExactPartFromDamageInfo
 {
     public static bool pickShield;
 
-    private static void Prefix(DamageInfo dinfo, Pawn pawn)
+    public static void Prefix(DamageInfo dinfo, Pawn pawn)
     {
         if (dinfo.Instigator is not Pawn pawn2 || pawn.kindDef != RM_DefOf.RM_Mech_Behemoth)
         {
@@ -23,7 +23,7 @@ public static class DamageWorker_AddInjury_GetExactPartFromDamageInfo
         }
     }
 
-    private static void Postfix()
+    public static void Postfix()
     {
         pickShield = false;
     }

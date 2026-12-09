@@ -27,7 +27,7 @@ public static class Pawn_TryGetAttackVerb
         return false;
     }
 
-    private static void Postfix(Pawn __instance, ref Verb __result)
+    public static void Postfix(Pawn __instance, ref Verb __result)
     {
         if (__instance.kindDef != RM_DefOf.RM_Mech_Vulture)
         {

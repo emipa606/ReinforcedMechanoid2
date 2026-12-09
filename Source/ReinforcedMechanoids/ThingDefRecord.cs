@@ -11,6 +11,6 @@ public class ThingDefRecord
     public void LoadDataFromXmlCustom(XmlNode xmlRoot)
     {
         DirectXmlCrossRefLoader.RegisterObjectWantsCrossRef(this, "thing", xmlRoot);
-        commonality = ParseHelper.FromString<float>(xmlRoot.FirstChild.Value);
+        commonality = ParseHelper.FromString<float>(xmlRoot.FirstChild?.Value);
     }
 }

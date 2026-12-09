@@ -11,6 +11,6 @@ public class PawnKindRecord
     public void LoadDataFromXmlCustom(XmlNode xmlRoot)
     {
         DirectXmlCrossRefLoader.RegisterObjectWantsCrossRef(this, "pawnKind", xmlRoot);
-        commonality = ParseHelper.FromString<float>(xmlRoot.FirstChild.Value);
+        commonality = ParseHelper.FromString<float>(xmlRoot.FirstChild?.Value);
     }
 }

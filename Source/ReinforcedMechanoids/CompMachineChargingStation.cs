@@ -14,7 +14,6 @@ public class CompMachineChargingStation : CompPawnDependsOn
     public static readonly List<CompMachineChargingStation> cachedChargingStations = [];
     public static readonly Dictionary<Thing, CompMachineChargingStation> cachedChargingStationsDict = new();
     private Area allowedArea;
-    private CompPowerTrader compPower;
     public bool energyDrainMode = true;
     public bool forceStay;
     public bool wantsRespawn; //Used to determine whether a rebuild job is desired
@@ -24,9 +23,9 @@ public class CompMachineChargingStation : CompPawnDependsOn
     {
         get
         {
-            compPower ??= parent.TryGetComp<CompPowerTrader>();
+            field ??= parent.TryGetComp<CompPowerTrader>();
 
-            return compPower;
+            return field;
         }
     }
 
@@ -83,7 +82,7 @@ public class CompMachineChargingStation : CompPawnDependsOn
                 foreach (var skill in workType.relevantSkills)
                 {
                     var record = myPawn.skills.skills.Find(rec => rec.def == skill);
-                    record.levelInt = Props.skillLevel;
+                    record?.levelInt = Props.skillLevel;
                 }
 
                 myPawn.workSettings.SetPriority(workType, 1);
@@ -109,10 +108,7 @@ public class CompMachineChargingStation : CompPawnDependsOn
 
         myPawn.needs.TryGetNeed<Need_Power>().CurLevel = 0;
 
-        if (myPawn.playerSettings != null)
-        {
-            myPawn.playerSettings.AreaRestrictionInPawnCurrentMap = allowedArea;
-        }
+        myPawn.playerSettings?.AreaRestrictionInPawnCurrentMap = allowedArea;
 
         wantsRespawn = false;
     }

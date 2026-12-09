@@ -7,7 +7,7 @@ namespace ReinforcedMechanoids.Harmony;
 [HarmonyPatch(typeof(StatWorker), nameof(StatWorker.IsDisabledFor))]
 internal static class StatWorker_IsDisabledFor
 {
-    private static bool Prefix(Thing thing, ref bool __result)
+    public static bool Prefix(Thing thing, ref bool __result)
     {
         if (thing is not Pawn pawn || !pawn.RaceProps.IsMechanoid)
         {

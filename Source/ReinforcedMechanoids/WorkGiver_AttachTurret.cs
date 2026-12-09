@@ -16,7 +16,7 @@ internal class WorkGiver_AttachTurret : WorkGiver_Scanner
         var chargingStationComp = t.TryGetComp<CompMachineChargingStation>();
         var mech = chargingStationComp?.myPawn;
         var comp = mech?.TryGetComp<CompMachine>();
-        if (mech is null || comp == null || comp.turretToInstall == null)
+        if (mech is null || comp?.turretToInstall == null)
         {
             return false;
         }

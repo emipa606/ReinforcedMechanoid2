@@ -244,6 +244,11 @@ public class LordToil_WraithSiege : LordToil_AssaultColony
         var pointsLeft = points;
         var thingDef = source.Where(x => x.building.buildingTags.Contains("MechClusterCombatThreat"))
             .MinBy(x => x.building.combatPower);
+        if (thingDef == null)
+        {
+            return list;
+        }
+
         for (pointsLeft = Mathf.Max(pointsLeft, thingDef.building.combatPower);
              pointsLeft > 0f && source
                  .Where(x => x.building.combatPower <= pointsLeft &&

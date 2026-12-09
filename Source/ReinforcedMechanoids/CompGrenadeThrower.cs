@@ -10,7 +10,6 @@ namespace ReinforcedMechanoids;
 
 public class CompGrenadeThrower : ThingComp, PawnGizmoProvider
 {
-    private ThingWithComps grenadeLauncher;
     private int nextAllowedThrowTick;
 
     private CompProperties_GrenadeThrower Props => props as CompProperties_GrenadeThrower;
@@ -19,9 +18,9 @@ public class CompGrenadeThrower : ThingComp, PawnGizmoProvider
     {
         get
         {
-            grenadeLauncher ??= ThingMaker.MakeThing(Props.grenadeLauncher) as ThingWithComps;
+            field ??= ThingMaker.MakeThing(Props.grenadeLauncher) as ThingWithComps;
 
-            return grenadeLauncher;
+            return field;
         }
     }
 

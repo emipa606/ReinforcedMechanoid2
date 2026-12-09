@@ -6,7 +6,7 @@ namespace ReinforcedMechanoids.Harmony;
 [HarmonyPatch(typeof(HediffSet), nameof(HediffSet.GetRandomNotMissingPart))]
 public static class HediffSet_GetRandomNotMissingPart
 {
-    private static void Postfix(HediffSet __instance, ref BodyPartRecord __result)
+    public static void Postfix(HediffSet __instance, ref BodyPartRecord __result)
     {
         if (!DamageWorker_AddInjury_GetExactPartFromDamageInfo.pickShield || !Rand.Chance(0.8f))
         {

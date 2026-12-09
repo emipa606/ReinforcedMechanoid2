@@ -6,8 +6,6 @@ namespace ReinforcedMechanoids;
 
 public class CommandAction_RightClickWeather(CompCauseGameCondition_ForceWeather comp) : Command_Action
 {
-    public readonly CompCauseGameCondition_ForceWeather comp = comp;
-
     public override IEnumerable<FloatMenuOption> RightClickFloatMenuOptions
     {
         get

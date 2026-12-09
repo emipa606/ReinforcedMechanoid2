@@ -6,9 +6,9 @@ using Verse.AI;
 namespace ReinforcedMechanoids.Harmony;
 
 [HarmonyPatch(typeof(Pawn_PathFollower), nameof(Pawn_PathFollower.StartPath))]
-public class Pawn_PathFollower_StartPath
+public static class Pawn_PathFollower_StartPath
 {
-    private static void Postfix(Pawn_PathFollower __instance, Pawn ___pawn)
+    public static void Postfix(Pawn_PathFollower __instance, Pawn ___pawn)
     {
         var comp = ___pawn.GetComp<CompPawnJumper>();
         var destination = __instance.Destination;

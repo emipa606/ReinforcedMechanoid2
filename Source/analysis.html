@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Reinforced Mechanoid 2 (Continued) analysis</title>
+</head>
+<body>
+<h1>Reinforced Mechanoid 2 (Continued) analysis</h1>
+<h3 id="recommendations">Recommendations</h3>
+<h4 id="reinforced-mechanoid-2-continued-alpha-mechs-band-node-compatibility">1. Reinforced Mechanoid 2 (Continued) - Alpha Mechs Band Node Compatibility</h4>
+<ul>
+<li><strong>Priority:</strong> High</li>
+<li><strong>Title:</strong> Bandwidth Calculation Issue with Alpha Mechs Band Nodes</li>
+<li><strong>Implementation Idea:</strong> Ensure that the Gestalt Engine recalculates bandwidth whenever an Alpha Mechs band node is added, removed, or changed. This could involve checking if the dummy mechanitor pawn's hediffs need to be updated or if the Gestalt Engine should directly query the Alpha Mechs nodes for their current state.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Trello card <a href="https://trello.com/c/GEXJLKSG">Trello Card</a></li>
+</ul>
+<h4 id="reinforced-mechanoid-2-continued-floating-island-incompatibility">2. Reinforced Mechanoid 2 (Continued) - Floating Island Incompatibility</h4>
+<ul>
+<li><strong>Priority:</strong> Medium</li>
+<li><strong>Title:</strong> Incompatibility with Layered Atmosphere and Orbit on Floating Islands</li>
+<li><strong>Implementation Idea:</strong> Investigate if there are specific atmospheric or environmental calculations that are not being adjusted for floating islands. Consider modifying the code to handle atmospheric conditions differently when the player is on a floating island.</li>
+<li><strong>Confidence:</strong> Low</li>
+<li><strong>Source:</strong> Trello card <a href="https://trello.com/c/nADvePa2">Trello Card</a></li>
+</ul>
+<h3 id="semantic-summary-suggestions-no-trello-cards">Semantic-summary suggestions (no Trello cards)</h3>
+<h4 id="potential-null-reference-in-compbandnode_compgetgizmosextra_patch">1. Potential Null Reference in CompBandNode_CompGetGizmosExtra_Patch</h4>
+<ul>
+<li><strong>Priority:</strong> Low</li>
+<li><strong>Title:</strong> Null Reference in Gizmos Calculation</li>
+<li><strong>Implementation Idea:</strong> Ensure that all necessary objects are checked for null before accessing their properties in the <code>CompBandNode_CompGetGizmosExtra_Patch.Postfix</code> method. This could prevent potential runtime errors.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h4 id="inefficient-bandwidth-calculation-in-compproperties_upgradeable">2. Inefficient Bandwidth Calculation in CompProperties_Upgradeable</h4>
+<ul>
+<li><strong>Priority:</strong> Low</li>
+<li><strong>Title:</strong> Inefficient Bandwidth Calculation</li>
+<li><strong>Implementation Idea:</strong> Review the <code>CompProperties_Upgradeable</code> class to ensure that bandwidth calculations are optimized. Consider caching results or simplifying calculations to reduce performance overhead.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h3 id="deferred-work">Deferred Work</h3>
+<h4 id="reinforced-mechanoid-2-continued-alpha-mechs-band-node-compatibility-1">1. Reinforced Mechanoid 2 (Continued) - Alpha Mechs Band Node Compatibility</h4>
+<ul>
+<li><strong>Priority:</strong> Low</li>
+<li><strong>Title:</strong> Bandwidth Calculation Issue with Alpha Mechs Band Nodes</li>
+<li><strong>Implementation Idea:</strong> Further investigate the interaction between the Gestalt Engine and Alpha Mechs band nodes. This may involve more complex changes to how the mod reads and updates bandwidth values.</li>
+<li><strong>Confidence:</strong> Low</li>
+<li><strong>Source:</strong> Trello card <a href="https://trello.com/c/GEXJLKSG">Trello Card</a></li>
+</ul>
+<h4 id="reinforced-mechanoid-2-continued-floating-island-incompatibility-1">2. Reinforced Mechanoid 2 (Continued) - Floating Island Incompatibility</h4>
+<ul>
+<li><strong>Priority:</strong> Low</li>
+<li><strong>Title:</strong> Incompatibility with Layered Atmosphere and Orbit on Floating Islands</li>
+<li><strong>Implementation Idea:</strong> Conduct a thorough review of the atmospheric and environmental handling code to identify and fix any issues specific to floating islands.</li>
+<li><strong>Confidence:</strong> Low</li>
+<li><strong>Source:</strong> Trello card <a href="https://trello.com/c/nADvePa2">Trello Card</a></li>
+</ul>
+
+</body>
+</html>

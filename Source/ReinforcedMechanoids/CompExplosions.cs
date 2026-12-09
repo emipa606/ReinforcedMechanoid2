@@ -12,9 +12,9 @@ public class CompExplosions : ThingComp
 
     private readonly Dictionary<int, bool> hadHealthHigherThanThresholds = new();
 
-    private int currentExplosionCount;
-
     private int curTicks;
+
+    private int currentExplosionCount;
 
     private int lastExplosionTicks;
 

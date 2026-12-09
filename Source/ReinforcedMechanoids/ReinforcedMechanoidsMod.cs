@@ -206,13 +206,14 @@ internal class ReinforcedMechanoidsMod : Mod
 
             var checkOn = !ReinforcedMechanoidsSettings.disabledMechanoids.Contains(allDef.defName);
             listing_Standard.CheckboxLabeled(allDef.LabelCap, ref checkOn);
-            if (checkOn && ReinforcedMechanoidsSettings.disabledMechanoids.Contains(allDef.defName))
+            switch (checkOn)
             {
-                ReinforcedMechanoidsSettings.disabledMechanoids.Remove(allDef.defName);
-            }
-            else if (!checkOn && !ReinforcedMechanoidsSettings.disabledMechanoids.Contains(allDef.defName))
-            {
-                ReinforcedMechanoidsSettings.disabledMechanoids.Add(allDef.defName);
+                case true when ReinforcedMechanoidsSettings.disabledMechanoids.Contains(allDef.defName):
+                    ReinforcedMechanoidsSettings.disabledMechanoids.Remove(allDef.defName);
+                    break;
+                case false when !ReinforcedMechanoidsSettings.disabledMechanoids.Contains(allDef.defName):
+                    ReinforcedMechanoidsSettings.disabledMechanoids.Add(allDef.defName);
+                    break;
             }
         }
 

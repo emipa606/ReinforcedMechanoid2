@@ -15,7 +15,7 @@ public static class WanderUtility_GetColonyWanderRoot
         {
             if (pawn.Map == null || pawn is not Machine || pawn.Faction != Faction.OfPlayer ||
                 !__result.IsForbidden(pawn) ||
-                !(pawn.playerSettings?.EffectiveAreaRestrictionInPawnCurrentMap.ActiveCells).Any())
+                !(pawn.playerSettings?.EffectiveAreaRestrictionInPawnCurrentMap.ActiveCells!).Any())
             {
                 return;
             }

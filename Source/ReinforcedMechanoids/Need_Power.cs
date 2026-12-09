@@ -5,9 +5,6 @@ namespace ReinforcedMechanoids;
 
 public class Need_Power : Need
 {
-    private CompMachineChargingStation compChargingMachine;
-
-    private CompMachine compMachine;
     private int lastRestTick = -999;
 
     public Need_Power(Pawn pawn)
@@ -26,12 +23,12 @@ public class Need_Power : Need
     {
         get
         {
-            if (compMachine is null && CompMachine.cachedMachinesPawns.TryGetValue(pawn, out var comp))
+            if (field is null && CompMachine.cachedMachinesPawns.TryGetValue(pawn, out var comp))
             {
-                compMachine = comp;
+                field = comp;
             }
 
-            return compMachine;
+            return field;
         }
     }
 
@@ -39,9 +36,9 @@ public class Need_Power : Need
     {
         get
         {
-            compChargingMachine ??= MachineComp?.myBuilding?.TryGetComp<CompMachineChargingStation>();
+            field ??= MachineComp?.myBuilding?.TryGetComp<CompMachineChargingStation>();
 
-            return compChargingMachine;
+            return field;
         }
     }
 
@@ -53,17 +50,15 @@ public class Need_Power : Need
     {
         get
         {
-            if (CurLevel < 0.01f)
+            switch (CurLevel)
             {
-                return RestCategory.Exhausted;
+                case < 0.01f:
+                    return RestCategory.Exhausted;
+                case < 0.14f:
+                    return RestCategory.VeryTired;
+                default:
+                    return CurLevel < 0.28f ? RestCategory.Tired : RestCategory.Rested;
             }
-
-            if (CurLevel < 0.14f)
-            {
-                return RestCategory.VeryTired;
-            }
-
-            return CurLevel < 0.28f ? RestCategory.Tired : RestCategory.Rested;
         }
     }
 
@@ -98,13 +93,14 @@ public class Need_Power : Need
 
             if (pawn.Position == compChargingStation.parent?.Position)
             {
-                if (CurLevel >= 0.99f && compChargingStation.energyDrainMode)
+                switch (CurLevel)
                 {
-                    compChargingStation.StopEnergyDrain();
-                }
-                else if (CurLevel < 0.99f && !compChargingStation.energyDrainMode)
-                {
-                    compChargingStation.StartEnergyDrain();
+                    case >= 0.99f when compChargingStation.energyDrainMode:
+                        compChargingStation.StopEnergyDrain();
+                        break;
+                    case < 0.99f when !compChargingStation.energyDrainMode:
+                        compChargingStation.StartEnergyDrain();
+                        break;
                 }
             }
             else if (CurLevel < 0.99f && !compChargingStation.energyDrainMode)

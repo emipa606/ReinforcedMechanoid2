@@ -15,19 +15,19 @@ public class Trigger_SpecificPawnLost(
     int? minTicks = null)
     : Trigger
 {
-    public readonly float chance = chance;
+    private readonly float chance = chance;
 
-    public readonly bool requireInstigatorWithFaction = requireInstigatorWithFaction;
+    private readonly int? minTicks = minTicks;
 
-    public readonly Faction requireInstigatorWithSpecificFaction = requireInstigatorWithSpecificFaction;
+    private readonly bool requireInstigatorWithFaction = requireInstigatorWithFaction;
 
-    public readonly List<Pawn> requireSpecificPawn = requireSpecificPawn;
+    private readonly Faction requireInstigatorWithSpecificFaction = requireInstigatorWithSpecificFaction;
 
-    public readonly DutyDef skipDuty = skipDuty;
+    private readonly List<Pawn> requireSpecificPawn = requireSpecificPawn;
 
-    public int? minTick;
+    private readonly DutyDef skipDuty = skipDuty;
 
-    public int? minTicks = minTicks;
+    private int? minTick;
 
     public override void SourceToilBecameActive(Transition transition, LordToil previousToil)
     {

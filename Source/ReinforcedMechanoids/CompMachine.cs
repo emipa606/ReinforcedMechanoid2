@@ -59,10 +59,7 @@ public class CompMachine : CompDependsOnBuilding, PawnGizmoProvider
                     {
                         turretToInstall = thing;
                         var comp = myBuilding.GetComp<CompMachineChargingStation>();
-                        if (comp != null)
-                        {
-                            comp.wantsRest = true;
-                        }
+                        comp?.wantsRest = true;
                     }, thing.building.turretGunDef);
                     options.Add(opt);
                 }
@@ -173,9 +170,10 @@ public class CompMachine : CompDependsOnBuilding, PawnGizmoProvider
 
     private bool IsTurretAllowed(ThingDef t)
     {
-        if (t.building == null || t.building.turretGunDef == null || t.costList == null
-            || t.GetCompProperties<CompProperties_Mannable>() != null || t.size.x > 3 || t.size.z > 3 ||
-            !t.IsResearchFinished)
+        if (t.building?.turretGunDef == null || t.costList == null
+                                             || t.GetCompProperties<CompProperties_Mannable>() != null ||
+                                             t.size.x > 3 || t.size.z > 3 ||
+                                             !t.IsResearchFinished)
         {
             return false;
         }
