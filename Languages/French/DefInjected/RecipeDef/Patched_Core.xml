@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_ConvertCellOne.label>convertir une cellule mécanoïde vers mon mod</RM_ConvertCellOne.label>
+  <RM_ConvertCellOne.description>Convertir une cellule mécanoïde de « Mechanoid Power (Continued) » vers mon mod. Cette recette n'apparaît que si les deux mods sont chargés et sert à passer de l'un à l'autre !</RM_ConvertCellOne.description>
+  <RM_ConvertCellOne.jobString>Convertit une cellule.</RM_ConvertCellOne.jobString>
+  <RM_ConvertCellTwo.label>convertir une cellule mécanoïde depuis mon mod</RM_ConvertCellTwo.label>
+  <RM_ConvertCellTwo.description>Convertir une cellule mécanoïde de mon mod vers « Mechanoid Power (Continued) ». Cette recette n'apparaît que si les deux mods sont chargés et sert à passer de l'un à l'autre !</RM_ConvertCellTwo.description>
+  <RM_ConvertCellTwo.jobString>Convertit une cellule.</RM_ConvertCellTwo.jobString>
+</LanguageData>

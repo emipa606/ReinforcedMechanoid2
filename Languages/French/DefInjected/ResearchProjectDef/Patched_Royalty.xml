@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_WeatherController.label>contrôleur météo</RM_WeatherController.label>
+  <RM_WeatherController.description>Vous permet de construire un contrôleur météo, pour choisir la météo locale.</RM_WeatherController.description>
+  <RM_ClimateAdjuster.label>modificateur de climat</RM_ClimateAdjuster.label>
+  <RM_ClimateAdjuster.description>Vous permet de construire un modificateur de climat, pour modifier le climat local.</RM_ClimateAdjuster.description>
+  <RM_SunBlocker.label>occultateur solaire</RM_SunBlocker.label>
+  <RM_SunBlocker.description>Vous permet de construire un occultateur solaire, qui crée à haute altitude des champs exotiques bloquant le soleil.</RM_SunBlocker.description>
+</LanguageData>

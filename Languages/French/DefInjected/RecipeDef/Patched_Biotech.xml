@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_Mech_Vulture.jobString>Produit un mécanoïde.</RM_Mech_Vulture.jobString>
+  <RM_Mech_Vulture.label>produire un vautour</RM_Mech_Vulture.label>
+  <RM_Mech_Vulture.description>Produire un mécanoïde vautour.</RM_Mech_Vulture.description>
+  <RM_Mech_Caretaker.jobString>Produit un mécanoïde.</RM_Mech_Caretaker.jobString>
+  <RM_Mech_Caretaker.label>produire un gardien</RM_Mech_Caretaker.label>
+  <RM_Mech_Caretaker.description>Produire un mécanoïde gardien.</RM_Mech_Caretaker.description>
+  <RM_Mech_Falcon.jobString>Produit un mécanoïde.</RM_Mech_Falcon.jobString>
+  <RM_Mech_Falcon.label>produire un faucon</RM_Mech_Falcon.label>
+  <RM_Mech_Falcon.description>Produire un mécanoïde faucon.</RM_Mech_Falcon.description>
+  <RM_Mech_Gremlin.jobString>Produit un mécanoïde.</RM_Mech_Gremlin.jobString>
+  <RM_Mech_Gremlin.label>produire un gremlin</RM_Mech_Gremlin.label>
+  <RM_Mech_Gremlin.description>Produire un mécanoïde gremlin.</RM_Mech_Gremlin.description>
+  <RM_Mech_Harpy.jobString>Produit un mécanoïde.</RM_Mech_Harpy.jobString>
+  <RM_Mech_Harpy.label>produire une harpie</RM_Mech_Harpy.label>
+  <RM_Mech_Harpy.description>Produire un mécanoïde harpie.</RM_Mech_Harpy.description>
+  <RM_Mech_Ranger.jobString>Produit un mécanoïde.</RM_Mech_Ranger.jobString>
+  <RM_Mech_Ranger.label>produire un ranger</RM_Mech_Ranger.label>
+  <RM_Mech_Ranger.description>Produire un mécanoïde ranger.</RM_Mech_Ranger.description>
+  <RM_Mech_Zealot.jobString>Produit un mécanoïde.</RM_Mech_Zealot.jobString>
+  <RM_Mech_Zealot.label>produire un zélote</RM_Mech_Zealot.label>
+  <RM_Mech_Zealot.description>Produire un mécanoïde zélote.</RM_Mech_Zealot.description>
+  <RM_Mech_Marshal.jobString>Produit un mécanoïde.</RM_Mech_Marshal.jobString>
+  <RM_Mech_Marshal.label>produire un maréchal</RM_Mech_Marshal.label>
+  <RM_Mech_Marshal.description>Produire un mécanoïde maréchal.</RM_Mech_Marshal.description>
+  <RM_Mech_Sentinel.jobString>Produit un mécanoïde.</RM_Mech_Sentinel.jobString>
+  <RM_Mech_Sentinel.label>produire une sentinelle</RM_Mech_Sentinel.label>
+  <RM_Mech_Sentinel.description>Produire un mécanoïde sentinelle.</RM_Mech_Sentinel.description>
+  <RM_Mech_Behemoth.jobString>Produit un mécanoïde.</RM_Mech_Behemoth.jobString>
+  <RM_Mech_Behemoth.label>produire un béhémoth</RM_Mech_Behemoth.label>
+  <RM_Mech_Behemoth.description>Produire un mécanoïde béhémoth.</RM_Mech_Behemoth.description>
+  <RM_Mech_Wraith.jobString>Produit un mécanoïde.</RM_Mech_Wraith.jobString>
+  <RM_Mech_Wraith.label>produire un spectre</RM_Mech_Wraith.label>
+  <RM_Mech_Wraith.description>Produire un mécanoïde spectre.</RM_Mech_Wraith.description>
+  <RM_Mech_Locust.jobString>Produit un mécanoïde.</RM_Mech_Locust.jobString>
+  <RM_Mech_Locust.label>produire une locuste</RM_Mech_Locust.label>
+  <RM_Mech_Locust.description>Produire un mécanoïde locuste.</RM_Mech_Locust.description>
+</LanguageData>

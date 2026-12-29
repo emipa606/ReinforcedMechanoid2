@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_WeatherController.label>météo contrôlée</RM_WeatherController.label>
+  <RM_WeatherController.description>Votre contrôleur météo impose cette météo.</RM_WeatherController.description>
+  <RM_WeatherController.descriptionFuture>Votre système de contrôle de la météo imposera [forcedWeather_indefinite] autour de [map_definite] pendant [gameConditionDuration_duration]</RM_WeatherController.descriptionFuture>
+  <RM_WeatherController.endMessage>Votre contrôleur météo ne modifie plus la météo.</RM_WeatherController.endMessage>
+  <RM_WeatherController.letterText>Votre contrôleur météo a commencé à modifier la météo.</RM_WeatherController.letterText>
+  <RM_ClimateAdjustment.label>modification climatique</RM_ClimateAdjustment.label>
+  <RM_ClimateAdjustment.description>Votre modificateur de climat modifie la température.</RM_ClimateAdjustment.description>
+  <RM_ClimateAdjustment.letterText>Votre modificateur de climat a commencé à modifier la température.</RM_ClimateAdjustment.letterText>
+  <RM_SunBlocker.label>soleil occulté</RM_SunBlocker.label>
+  <RM_SunBlocker.description>Votre occultateur solaire rend la haute atmosphère opaque et bloque le soleil.</RM_SunBlocker.description>
+  <RM_SunBlocker.letterText>Votre occultateur solaire a commencé à bloquer le soleil.</RM_SunBlocker.letterText>
+  <RM_EMIDynamo.label>dynamo IEM</RM_EMIDynamo.label>
+  <RM_EMIDynamo.letterText>dynamo IEM</RM_EMIDynamo.letterText>
+  <RM_EMIDynamo.description>dynamo IEM</RM_EMIDynamo.description>
+  <RM_EMIDynamo.descriptionFuture>dynamo IEM</RM_EMIDynamo.descriptionFuture>
+  <RM_EMIDynamo.endMessage>dynamo IEM</RM_EMIDynamo.endMessage>
+</LanguageData>

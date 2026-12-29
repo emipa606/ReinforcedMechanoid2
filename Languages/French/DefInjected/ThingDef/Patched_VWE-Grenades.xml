@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <VWE_Apparel_GrenadePlasmaImmolator.comps.CompApparelReloadable.chargeNoun>plasma</VWE_Apparel_GrenadePlasmaImmolator.comps.CompApparelReloadable.chargeNoun>
+  <VWE_Apparel_GrenadePlasmaImmolator.label>ceinture de grenades immolatrices</VWE_Apparel_GrenadePlasmaImmolator.label>
+  <VWE_Apparel_GrenadePlasmaImmolator.description>Une ceinture de grenades antipersonnel à impulsion de plasma. L'explosion enflamme tout aux alentours. Se recharge avec des grenades à plasma.</VWE_Apparel_GrenadePlasmaImmolator.description>
+  <VWE_Apparel_GrenadePlasmaImmolator.verbs.throw_plasma_grenade.label>lancer une grenade à plasma</VWE_Apparel_GrenadePlasmaImmolator.verbs.throw_plasma_grenade.label>
+</LanguageData>

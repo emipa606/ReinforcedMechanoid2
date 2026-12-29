@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_Apparel_SkimmerPack.comps.CompApparelReloadable.chargeNoun>saut</RM_Apparel_SkimmerPack.comps.CompApparelReloadable.chargeNoun>
+  <RM_Apparel_SkimmerPack.label>pack Skimmer</RM_Apparel_SkimmerPack.label>
+  <RM_Apparel_SkimmerPack.description>Une fusée à usage individuel pour les vols courts, récupérée sur un mécanoïde harpie. Avec son harnais et son assistant de guidage intégrés, ce pack dorsal permet à n'importe qui de faire de grands bonds à toute vitesse, même par-dessus des obstacles. Il ne se recharge pas et son nombre d'utilisations est limité.\n\nCertaines armées de technologie spatiale ont des spécialistes du corps à corps qui s'en servent pour franchir les obstacles et fondre sur l'ennemi.</RM_Apparel_SkimmerPack.description>
+  <RM_Apparel_SkimmerPack.verbs.jump.label>saut</RM_Apparel_SkimmerPack.verbs.jump.label>
+  <RM_MeleeWeapon_PlasmaBane.label>fléau plasmique</RM_MeleeWeapon_PlasmaBane.label>
+  <RM_MeleeWeapon_PlasmaBane.description>Une dague double à noyaux métalliques, munie d'un tranchant. Le plasma enveloppe chaque noyau, maintenu par un puissant champ d'énergie. Ce champ délicat tranche les cibles, tandis que la gaine de plasma les brûle ou les enflamme.\n\nSa technologie est bien plus avancée que celle des modèles simples et évite à l'utilisateur de se blesser, mais elle est aussi très difficile à reproduire.</RM_MeleeWeapon_PlasmaBane.description>
+  <RM_MeleeWeapon_PlasmaBane.tools.points.label>pointes</RM_MeleeWeapon_PlasmaBane.tools.points.label>
+  <RM_MeleeWeapon_PlasmaBane.tools.left_edge.label>tranchant gauche</RM_MeleeWeapon_PlasmaBane.tools.left_edge.label>
+  <RM_MeleeWeapon_PlasmaBane.tools.right_edge.label>tranchant droit</RM_MeleeWeapon_PlasmaBane.tools.right_edge.label>
+  <RM_MeleeWeapon_PlasmaSword.label>épée plasmique</RM_MeleeWeapon_PlasmaSword.label>
+  <RM_MeleeWeapon_PlasmaSword.description>Une longue épée double à noyaux métalliques, munie d'un tranchant. Le plasma enveloppe chaque noyau, maintenu par un puissant champ d'énergie. Ce champ précis tranche les cibles, tandis que la gaine de plasma les brûle ou les enflamme. La complexité du noyau rend son tranchant particulièrement mortel.\n\nSa technologie est bien plus avancée que celle des modèles simples et évite à l'utilisateur de se blesser, mais elle est aussi très difficile à reproduire.</RM_MeleeWeapon_PlasmaSword.description>
+  <RM_MeleeWeapon_PlasmaSword.tools.points.label>pointes</RM_MeleeWeapon_PlasmaSword.tools.points.label>
+  <RM_MeleeWeapon_PlasmaSword.tools.left_edge.label>tranchant gauche</RM_MeleeWeapon_PlasmaSword.tools.left_edge.label>
+  <RM_MeleeWeapon_PlasmaSword.tools.right_edge.label>tranchant droit</RM_MeleeWeapon_PlasmaSword.tools.right_edge.label>
+  <RM_ChipWeather.label>puce de contrôle météo</RM_ChipWeather.label>
+  <RM_ChipWeather.description>Une petite puce qui permet de commander un contrôleur météo.</RM_ChipWeather.description>
+  <RM_ChipClimate.label>puce de modificateur de climat</RM_ChipClimate.label>
+  <RM_ChipClimate.description>Une petite puce qui permet de commander un modificateur de climat.</RM_ChipClimate.description>
+  <RM_ChipBlocker.label>puce d'occultateur solaire</RM_ChipBlocker.label>
+  <RM_ChipBlocker.description>Une petite puce qui permet de commander un occultateur solaire.</RM_ChipBlocker.description>
+  <RM_WeatherController.label>contrôleur météo</RM_WeatherController.label>
+  <RM_WeatherController.description>Un appareil ultratech qui contrôle la météo. À l'aide de produits chimiques et de champs exotiques, il lui impose une configuration précise.</RM_WeatherController.description>
+  <RM_ClimateAdjuster.label>modificateur de climat</RM_ClimateAdjuster.label>
+  <RM_ClimateAdjuster.description>Un appareil ultratech qui contrôle le climat. À l'aide de produits chimiques et de champs exotiques, il manipule l'atmosphère et modifie la température de cette région du monde.</RM_ClimateAdjuster.description>
+  <RM_SunBlocker.label>occultateur solaire</RM_SunBlocker.label>
+  <RM_SunBlocker.description>Une machine ultratech qui génère une nappe de champs exotiques à haute altitude, rendant le ciel opaque et bloquant le soleil.</RM_SunBlocker.description>
+  <RM_AncientShipEMIDynamo.label>ancienne dynamo IEM</RM_AncientShipEMIDynamo.label>
+  <RM_AncientShipEMIDynamo.description>Un énorme et ancien générateur d'interférences électromagnétiques de vaisseau. Il perturbe ou éteint les appareils électriques des régions voisines. Cet élément fait généralement partie d'un vaisseau beaucoup plus grand.</RM_AncientShipEMIDynamo.description>
+  <RM_AncientPsychicSuppressor.label>ancien suppresseur psychique</RM_AncientPsychicSuppressor.label>
+  <RM_AncientPsychicSuppressor.description>Un ancien appareil archotech de vaisseau, qui génère un immense champ de suppression psychique réglé sur un sexe précis. L'activité psychique des personnes de ce sexe est inhibée, ce qui réduit leur conscience. L'effet dépend de la sensibilité psychique de chacun. Cet élément fait généralement partie d'un vaisseau beaucoup plus grand.</RM_AncientPsychicSuppressor.description>
+  <RM_AncientPsychicDroner.label>ancien drone psychique</RM_AncientPsychicDroner.label>
+  <RM_AncientPsychicDroner.description>Un ancien appareil archotech de vaisseau, qui transmet les pensées d'une superintelligence folle. Il émet une immense onde psychique réglée sur un sexe, qui touche toute une région de la planète. Les personnes de ce sexe en sont perturbées : leur humeur baisse et elles peuvent sombrer dans la folie. L'effet dépend de la sensibilité psychique de chacun. Le détruire permet d'obtenir de précieuses ressources exotiques. Cet élément fait généralement partie d'un vaisseau beaucoup plus grand.</RM_AncientPsychicDroner.description>
+  <RM_AncientBulletShield.label>ancien bouclier bas</RM_AncientBulletShield.label>
+  <RM_AncientBulletShield.description>Un appareil qui projette un champ répulseur de quantité de mouvement. Les tirs peuvent sortir, mais pas entrer. Celui-ci est réglé sur les angles faibles et bloque les projectiles tirés au sol, comme les balles. Une attaque IEM peut le désactiver temporairement, en touchant le projecteur lui-même ou le bouclier avec des munitions IEM. Cet élément fait généralement partie d'un vaisseau beaucoup plus grand.</RM_AncientBulletShield.description>
+  <RM_AncientMortarShield.label>ancien bouclier haut</RM_AncientMortarShield.label>
+  <RM_AncientMortarShield.description>Un ancien appareil qui projette un champ répulseur de quantité de mouvement. Les tirs peuvent sortir, mais pas entrer. Celui-ci est réglé sur les angles élevés et bloque les obus de mortier. Une attaque IEM peut le désactiver temporairement, en touchant le projecteur lui-même ou le bouclier avec des munitions IEM. Cet élément fait généralement partie d'un vaisseau beaucoup plus grand.</RM_AncientMortarShield.description>
+</LanguageData>

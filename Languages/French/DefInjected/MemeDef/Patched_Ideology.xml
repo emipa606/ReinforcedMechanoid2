@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RM_TyrikanLegacy.label>héritage de Tyrikan</RM_TyrikanLegacy.label>
+  <RM_TyrikanLegacy.description>Nous sommes les enfants de Tyrikan : notre monde a peut-être disparu, mais pas nos idéaux.</RM_TyrikanLegacy.description>
+  <RM_TyrikanLegacy.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;ancien</li>
+    <li>memeAdjective-&gt;saint</li>
+    <li>memeAdjective-&gt;grand</li>
+    <li>memeAdjective-&gt;véritable</li>
+    <li>memeCreed-&gt;alliance</li>
+    <li>memeCreed-&gt;hiérarchie</li>
+    <li>memeMoralist-&gt;oracle</li>
+    <li>memeMoralist-&gt;visionnaire</li>
+    <li>memeMoralist-&gt;voyant</li>
+    <li>memeMoralist-&gt;devin</li>
+    <li>memeMoralist-&gt;augure</li>
+  </RM_TyrikanLegacy.generalRules.rulesStrings>
+</LanguageData>
