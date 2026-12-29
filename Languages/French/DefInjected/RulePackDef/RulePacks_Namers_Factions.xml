@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RM_NamerFactionRemnants.rulePack.rulesStrings>
-    <li>r_name-&gt;Les Vestiges de [TyrikanFactionName]</li>
-    <li>r_name-&gt;Les Restes de [TyrikanFactionName]</li>
+    <li>r_name->Les Vestiges de [TyrikanFactionName]</li>
+    <li>r_name->Les Restes de [TyrikanFactionName]</li>
   </RM_NamerFactionRemnants.rulePack.rulesStrings>
   <RM_NamerSettlementRemnants.rulePack.rulesStrings>
-    <li>r_name-&gt;[TyrikanShipsNamePrefix] [TyrikanShipsNameMiddle] [TyrikanShipsNamePostfix]</li>
-    <li>r_name-&gt;[TyrikanShipsNameFull]</li>
+    <li>r_name->[TyrikanShipsNamePrefix] [TyrikanShipsNameMiddle] [TyrikanShipsNamePostfix]</li>
+    <li>r_name->[TyrikanShipsNameFull]</li>
   </RM_NamerSettlementRemnants.rulePack.rulesStrings>
   <RM_LeaderTitleMakerTyrikan.rulePack.rulesStrings>
-    <li>r_leaderTitle-&gt;Hiérarque</li>
-    <li>r_leaderTitle-&gt;Être suprême</li>
-    <li>r_leaderTitle-&gt;Être sacré</li>
-    <li>r_leaderTitle-&gt;Être consacré</li>
+    <li>r_leaderTitle->Hiérarque</li>
+    <li>r_leaderTitle->Être suprême</li>
+    <li>r_leaderTitle->Être sacré</li>
+    <li>r_leaderTitle->Être consacré</li>
   </RM_LeaderTitleMakerTyrikan.rulePack.rulesStrings>
 </LanguageData>

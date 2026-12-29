@@ -1,4 +1,4 @@
-# [Reinforced Mechanoid 2 (Continued)]()
+# [Reinforced Mechanoid 2 (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3853558632)
 
 ![Image](https://img.litet.net/logos/Info.png)
 
@@ -144,4 +144,6 @@ Rimworld is owned by Tynan Sylvester and he wants you to finally buy his book!
 -  If you have the solution for a problem, please post it to the GitHub repository.
 -  Use [RimSort](https://github.com/RimSort/RimSort/releases/latest) to sort your mods
 
-  | tags:  gestalt engine  | gestalt engine
+  | tags:  gestalt engine  | gestalt engine 
+
+[![Image](https://img.shields.io/github/v/release/emipa606/ReinforcedMechanoid2?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3853558632) | gestalt engine
